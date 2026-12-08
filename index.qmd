@@ -1,5 +1,5 @@
 ---
-title: "Avery Rivers"
+title: "Jocelyn Leal"
 about:
   template: trestles
   image: images/avatar.svg
